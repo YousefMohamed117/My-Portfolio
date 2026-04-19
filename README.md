@@ -72,4 +72,13 @@ yarn preview
 bun run preview
 ```
 
+## Netlify Deployment
+
+This project is configured for Netlify with:
+
+- Build command: `npm run build`
+- Publish directory: `.output/public`
+
+When deployed on Netlify, the app uses `/` as its base URL automatically. For local GitHub Pages-style builds, set `NUXT_APP_BASE_URL=/portfolio/` before running the build.
+
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.

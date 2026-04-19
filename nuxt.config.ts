@@ -1,4 +1,6 @@
 // https://v3.nuxtjs.org/api/configuration/nuxt.config
+const baseURL = process.env.NUXT_APP_BASE_URL || (process.env.NETLIFY ? "/" : "/portfolio/");
+
 export default defineNuxtConfig({
   modules: [
     "@nuxtjs/tailwindcss",
@@ -28,7 +30,7 @@ export default defineNuxtConfig({
     viewer: true,
   },
   app: {
-    baseURL: "/portfolio/", // baseURL: '/<repository>/'
+    baseURL,
     buildAssetsDir: "assets",
     head: {
       title: "Yousef Mohamed",

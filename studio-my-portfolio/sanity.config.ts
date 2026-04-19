@@ -7,8 +7,9 @@ export default defineConfig({
   name: 'default',
   title: 'my-portfolio',
 
-  projectId: '8s5kq1d4',
-  dataset: 'production',
+  // Safely pull from .env, falling back to your defaults
+  projectId: process.env.SANITY_STUDIO_PROJECT_ID || '8s5kq1d4',
+  dataset: process.env.SANITY_STUDIO_DATASET || 'production',
 
   plugins: [structureTool(), visionTool()],
 
